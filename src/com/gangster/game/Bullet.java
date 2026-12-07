@@ -11,7 +11,7 @@ public class Bullet extends AbstractGameEntity {
     public Bullet(int x, int y) {
         super(x, y, BULLET_WIDTH, BULLET_HEIGHT);
     }
-
+//tuhin//
     @Override
     public void update() {
         moveBy(0, -BULLET_SPEED);
