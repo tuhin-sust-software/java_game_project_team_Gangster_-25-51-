@@ -1,0 +1,1 @@
+package snake.ui;import java.awt.Graphics;import snake.logic.Game;public interface Renderable {    void render(Graphics g, Game game);}

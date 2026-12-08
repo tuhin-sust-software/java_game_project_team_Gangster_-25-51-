@@ -1,0 +1,1 @@
+package snake.model;public interface Respawnable {    void respawn();}

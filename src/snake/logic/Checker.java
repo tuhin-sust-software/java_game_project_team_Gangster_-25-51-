@@ -1,0 +1,1 @@
+package snake.logic;public interface Checker {    void check();}
