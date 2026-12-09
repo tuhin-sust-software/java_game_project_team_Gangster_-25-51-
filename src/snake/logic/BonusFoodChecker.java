@@ -84,8 +84,8 @@ public class BonusFoodChecker extends SnakeChecker {
 
         // Check if snake eats bonus food
         if (bonusFood.isActive()
-                && snake.getX(0) == bonusFood.getX()
-                && snake.getY(0) == bonusFood.getY()) {
+                && snake.getHead().getX() == bonusFood.getX()
+                && snake.getHead().getY() == bonusFood.getY()) {
 
             snake.grow();
             snake.grow();
