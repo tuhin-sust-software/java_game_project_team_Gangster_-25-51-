@@ -45,7 +45,7 @@ public class GameRenderer implements Renderable {
 
         g.setFont(new Font("Ink Free", Font.BOLD, 25));
         FontMetrics m2 = g.getFontMetrics(g.getFont());
-        g.drawString("Press any key to restart",
+        g.drawString("Press Enter or Space to Restart",
                 (Constants.SCREEN_WIDTH - m2.stringWidth("Press Enter or Space to Restart")) / 2,
                 Constants.SCREEN_HIGHT / 2 + 60);
 
