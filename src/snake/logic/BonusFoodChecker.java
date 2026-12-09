@@ -41,6 +41,7 @@ class BonusFood {
     }
 }
 
+
 // Bonus Food Checker Class
 public class BonusFoodChecker extends SnakeChecker {
 
@@ -72,11 +73,25 @@ public class BonusFoodChecker extends SnakeChecker {
             bonusFood.deactivate();
         }
 
-      // Spawn bonus food after every 4 apples
+        // Spawn bonus food after every 4 apples
         if (appleCount > 0 && appleCount % 4 == 0
                 && appleCount != lastAppleCount) {
 
             bonusFood.spawn();
 
             lastAppleCount = appleCount;
-        } 
+        }
+
+        // Check if snake eats bonus food
+        if (bonusFood.isActive()
+                && snake.getX(0) == bonusFood.getX()
+                && snake.getY(0) == bonusFood.getY()) {
+
+            snake.grow();
+            snake.grow();
+
+            bonusScore = bonusScore + 50;
+
+            bonusFood.deactivate();
+        }
+    }
