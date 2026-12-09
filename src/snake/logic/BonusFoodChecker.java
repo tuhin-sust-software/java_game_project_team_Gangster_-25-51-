@@ -41,3 +41,35 @@ class BonusFood {
     }
 }
 
+// Bonus Food Checker Class
+public class BonusFoodChecker extends SnakeChecker {
+
+    private BonusFood bonusFood;
+    private AppleChecker appleChecker;
+
+    private int lastAppleCount = 0;
+    private int bonusScore = 0;
+
+    public BonusFoodChecker(Snake snake, AppleChecker appleChecker) {
+
+        super(snake);
+
+        bonusFood = new BonusFood();
+        this.appleChecker = appleChecker;
+    }
+
+    @Override
+    public void check() {
+
+        int appleCount = appleChecker.getAppleEaten();
+
+        // Reset bonus when game restarts
+        if (appleCount < lastAppleCount) {
+
+            lastAppleCount = 0;
+            bonusScore = 0;
+
+            bonusFood.deactivate();
+        }
+
+       
