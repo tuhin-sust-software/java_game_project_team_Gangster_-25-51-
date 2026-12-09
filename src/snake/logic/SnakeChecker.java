@@ -1,0 +1,1 @@
+package snake.logic;import snake.model.Snake;public abstract class SnakeChecker implements Checker {    protected final Snake snake;    protected SnakeChecker(Snake snake){        this.snake = snake;    }}
