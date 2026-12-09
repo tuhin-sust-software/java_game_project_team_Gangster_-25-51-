@@ -30,7 +30,17 @@ public class GameRenderer implements Renderable {
                     g.fillRect(snake.getX(i), snake.getY(i), Constants.UNIT_SIZE, Constants.UNIT_SIZE);
                 }
             }
-        }else gameOver(g);
+
+g.setColor(Color.WHITE);
+            g.setFont(new Font("Ink Free", Font.BOLD, 20));
+            g.drawString("Score: " + game.getScore(), 10, 30);
+
+        } else {
+            gameOver(g, game.getScore());   
+        }
+
+
+
     }
 
     private void gameOver(Graphics g){
@@ -41,7 +51,7 @@ public class GameRenderer implements Renderable {
 
 
 
-        
+
 
  g.setFont(new Font("Ink Free", Font.BOLD, 25));
         FontMetrics m2 = g.getFontMetrics(g.getFont());
