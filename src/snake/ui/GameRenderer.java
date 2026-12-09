@@ -44,7 +44,7 @@ g.setColor(Color.WHITE);
 
     }
 
-    private void gameOver(Graphics g){
+    private void gameOver(Graphics g, int score){
         g.setColor(Color.RED);
         g.setFont(new Font("Ink Free", Font.BOLD, 75));
         FontMetrics metrics = g.getFontMetrics(g.getFont());
