@@ -9,17 +9,26 @@ public class Game {
     private final Snake snake = new Snake();
     private final Apple apple = new Apple();
     private final GameLoop gameLoop;
+    private final AppleChecker appleChecker;
     private final Checker[] checkers;
 
     public Game(ActionListener listener){
         gameLoop = new GameLoop(Constants.DELAY, listener);
+        appleChecker = new AppleChecker(snake, apple);
         checkers = new Checker[] {
-                new AppleChecker(snake, apple),
+                appleChecker,
                 new CollisionChecker(snake, gameLoop)
         };
     }
 
     public void startGame(){
+        apple.respawn();
+        gameLoop.start();
+    }
+
+    public void restart(){
+        snake.reset();
+        appleChecker.reset();
         apple.respawn();
         gameLoop.start();
     }
@@ -45,17 +54,7 @@ public class Game {
         return gameLoop.isRunning();
     }
 
-
-
- //  every apple = 10 score
     public int getScore(){
-        for(Checker checker : checkers){
-            if(checker instanceof AppleChecker){
-                return ((AppleChecker) checker).getAppleEaten() * 10;
-            }
-        }
-        return 0;
+        return appleChecker.getAppleEaten();
     }
-
-
 }

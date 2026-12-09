@@ -15,10 +15,11 @@ public class GamePanel extends JPanel implements ActionListener {
         this.setPreferredSize(new Dimension(Constants.SCREEN_WIDTH, Constants.SCREEN_HIGHT));
         this.setBackground(Color.BLACK);
         this.setFocusable(true);
-        this.addKeyListener(new GameController(game));
+        this.addKeyListener(new MyKeyAdapter(game));
         game.startGame();
     }
 
+    @Override
     public void paintComponent(Graphics g){
         super.paintComponent(g);
         draw(g);
