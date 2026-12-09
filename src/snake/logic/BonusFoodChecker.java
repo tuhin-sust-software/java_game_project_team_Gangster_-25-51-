@@ -95,3 +95,22 @@ public class BonusFoodChecker extends SnakeChecker {
             bonusFood.deactivate();
         }
     }
+
+     // Return bonus score
+    public int getBonusScore() {
+        return bonusScore;
+    }
+
+    // Return bonus food information
+    public boolean isBonusActive() {
+        return bonusFood.isActive();
+    }
+
+    public int getBonusX() {
+        return bonusFood.getX();
+    }
+
+    public int getBonusY() {
+        return bonusFood.getY();
+    }
+}
