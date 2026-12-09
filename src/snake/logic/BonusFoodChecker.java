@@ -72,4 +72,11 @@ public class BonusFoodChecker extends SnakeChecker {
             bonusFood.deactivate();
         }
 
-       
+      // Spawn bonus food after every 4 apples
+        if (appleCount > 0 && appleCount % 4 == 0
+                && appleCount != lastAppleCount) {
+
+            bonusFood.spawn();
+
+            lastAppleCount = appleCount;
+        } 
