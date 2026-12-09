@@ -16,6 +16,11 @@ public class GamePanel extends JPanel implements ActionListener {
         this.setBackground(Color.BLACK);
         this.setFocusable(true);
         this.addKeyListener(new MyKeyAdapter(game));
+
+//add 1 line //
+
+        MusicPlayer.play("music.wav");
+
         game.startGame();
     }
 
