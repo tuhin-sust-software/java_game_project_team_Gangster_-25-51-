@@ -30,6 +30,7 @@ public class GameRenderer implements Renderable {
                     g.fillRect(snake.getX(i), snake.getY(i), Constants.UNIT_SIZE, Constants.UNIT_SIZE);
                 }
             }
+//add
 
 g.setColor(Color.WHITE);
             g.setFont(new Font("Ink Free", Font.BOLD, 20));
@@ -58,6 +59,18 @@ g.setColor(Color.WHITE);
         g.drawString("Press any key to restart",
             (Constants.SCREEN_WIDTH - m2.stringWidth("Press any key to restart")) / 2,
             Constants.SCREEN_HIGHT / 2 + 60);
+
+// add 
+
+g.setColor(Color.YELLOW);
+        g.setFont(new Font("Ink Free", Font.BOLD, 30));
+        FontMetrics m3 = g.getFontMetrics(g.getFont());
+        String scoreText = "Total Score: " + score;
+        g.drawString(scoreText,
+            (Constants.SCREEN_WIDTH - m3.stringWidth(scoreText)) / 2,
+            Constants.SCREEN_HIGHT / 2 + 120);
+
+
 
 
 
