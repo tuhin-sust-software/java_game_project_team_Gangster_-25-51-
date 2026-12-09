@@ -38,5 +38,18 @@ public class GameRenderer implements Renderable {
         g.setFont(new Font("Ink Free", Font.BOLD, 75));
         FontMetrics metrics = g.getFontMetrics(g.getFont());
         g.drawString("GAME OVER!",(Constants.SCREEN_WIDTH - metrics.stringWidth("GAME OVER!"))/2,Constants.SCREEN_HIGHT/2);
+
+
+
+        
+
+ g.setFont(new Font("Ink Free", Font.BOLD, 25));
+        FontMetrics m2 = g.getFontMetrics(g.getFont());
+        g.drawString("Press any key to restart",
+            (Constants.SCREEN_WIDTH - m2.stringWidth("Press any key to restart")) / 2,
+            Constants.SCREEN_HIGHT / 2 + 60);
+
+
+
     }
 }
