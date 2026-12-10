@@ -15,13 +15,7 @@ public class GamePanel extends JPanel implements ActionListener {
 
         game = new Game(this);
 
-        this.setPreferredSize(
-                new Dimension(
-                        Constants.SCREEN_WIDTH,
-                        Constants.SCREEN_HIGHT
-                )
-        );
-
+        this.setPreferredSize(new Dimension(Constants.SCREEN_WIDTH, Constants.SCREEN_HIGHT));
         this.setBackground(Color.BLACK);
         this.setFocusable(true);
 
